@@ -8,6 +8,9 @@
     font-family: 'Open sans', sans-serif;
 
     --text-logo: 400 2.5rem/auto var(--font-family);
+
+    --text-body: #C8CDD0;
+    --text-heading: #F9F9F9;
     
     --heading-md: 700 1.75rem/auto var(--font-family);
     --heading-sm: 700 1.125rem/auto var(--font-family);
@@ -16,7 +19,18 @@
     --body-sm: 500 0.875rem/auto var(--font-family);
     --body-xs: 500 0.75rem/auto var(--font-family);
 
+    --brand-light: #59B2FF;
+    --brand-mid: #3487CF;
+    --brand-dark: #1D6FB6;
     
+    --danger: #FF5959;
+    
+    --input-base: #1C1F21;
+    --input-stroke: #363B40;
+    --input-placeholder: #869198;
 
-
+    --shape-background: #131516;
+    --shape-body: #212427;
+    --shape-button: #2D3136;
+    --shape-hover: #383D42;
 }
