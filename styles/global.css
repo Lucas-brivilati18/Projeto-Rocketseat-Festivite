@@ -7,8 +7,16 @@
 :root {
     font-family: 'Open sans', sans-serif;
 
+    --text-logo: 400 2.5rem/auto var(--font-family);
+    
+    --heading-md: 700 1.75rem/auto var(--font-family);
+    --heading-sm: 700 1.125rem/auto var(--font-family);
 
-
+    --body-md: 500 1rem/auto var(--font-family);
+    --body-sm: 500 0.875rem/auto var(--font-family);
+    --body-xs: 500 0.75rem/auto var(--font-family);
 
     
+
+
 }
