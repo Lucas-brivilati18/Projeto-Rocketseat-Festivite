@@ -5,19 +5,21 @@
 }
 
 :root {
-    font-family: 'Open sans', sans-serif;
+    --font-family-1: "Leckerli One", sans-serif;
+    --font-family-2:"Baloo 2", sans-serif;
+    --font-family-3: 'Open sans', sans-serif;
 
-    --text-logo: 400 2.5rem/auto var(--font-family);
+    --text-logo: 400 2.5rem/auto var(--font-family-1);
 
     --text-body: #C8CDD0;
     --text-heading: #F9F9F9;
     
-    --heading-md: 700 1.75rem/auto var(--font-family);
-    --heading-sm: 700 1.125rem/auto var(--font-family);
+    --heading-md: 700 1.75rem/auto var(--font-family-2);
+    --heading-sm: 700 1.125rem/1.5 var(--font-family-2);
 
-    --body-md: 500 1rem/auto var(--font-family);
-    --body-sm: 500 0.875rem/auto var(--font-family);
-    --body-xs: 500 0.75rem/auto var(--font-family);
+    --body-md: 500 1rem/auto var(--font-family-3);
+    --body-sm: 500 0.875rem/auto var(--font-family-3);
+    --body-xs: 500 0.75rem/auto var(--font-family-3);
 
     --brand-light: #59B2FF;
     --brand-mid: #3487CF;
@@ -43,4 +45,10 @@
     --color-green: #59FF91;
     --color-cyan: #59FFF9;
     --color-navy: #6A59FF;
+}
+
+body{
+    background-color: #1E1E1E;
+    overflow: hidden;
+    padding: 1.25rem;
 }
