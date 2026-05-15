@@ -47,8 +47,27 @@
     --color-navy: #6A59FF;
 }
 
-body{
+body {
     background-color: #1E1E1E;
     overflow: hidden;
     padding: 1.25rem;
+}
+
+.full {
+    display: grid;
+    grid-column: 1/ -1;
+}
+
+::placeholder {
+    color: var(--input-placeholder);
+    font: var(--body-md);
+}
+
+input {
+    appearance: none;
+}
+
+legend {
+    font: var(--heading-sm);
+    color: var(--text-heading);
 }

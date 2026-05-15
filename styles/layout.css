@@ -51,11 +51,4 @@ aside {
         font-family: var(--font-family-2);
         color: var(--text-heading);
     }
-
-    & .event-info > span {
-        font: 700 1.125rem/1.5 var(--font-family-2);
-        color: var(--text-heading);
-
-        margin-bottom: 24px;
-    }
 }

@@ -1,0 +1,49 @@
+input[type="text"], input[type="email"], input[type="tel"] {
+    border-radius: 0.5rem;
+    border: 1px solid #363B40;
+    color: var(--text-heading);
+    height: 3rem;
+    background-color: var(--input-base);
+    padding: 13px 1rem;
+}
+
+textarea {
+    border-radius: 0.5rem;
+    border: 1px solid var(--input-stroke);
+    color: var(--text-heading);
+    background-color: var(--input-base);
+    padding: 13px 1rem;
+    margin-top: 12px;;               
+}
+
+input[type="date"] {
+    position: relative;
+    
+    color: #869198;
+    background-color: #1C1F21;
+    border-radius: 0.5rem;
+    border: 1px solid var(--input-stroke);
+
+    padding: 13px 1rem;
+    
+    cursor: pointer;
+
+    &::-webkit-calendar-picker-indicator {
+        opacity: 0;
+    }   
+}
+
+input[type="text"]:focus, textarea:focus, input[type="date"]:focus-within{
+    outline: none;
+    border: 1px solid var(--brand-light);
+    border-radius: 0.5rem;
+}
+
+input {
+    appearance: none;
+}
+
+label {
+    font: var(--body-sm);
+    color: var(--text-body);
+}
