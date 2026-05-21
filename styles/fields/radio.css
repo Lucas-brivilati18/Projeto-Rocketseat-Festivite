@@ -30,3 +30,40 @@
 #online:checked + label {
   display: block;
 }
+
+.color-picker .type-options {
+  display: flex;             
+  gap: 2rem;                
+  height: auto;              
+  padding-top: 1rem;
+}
+
+.color-picker .type-options input[type="radio"] {
+  display: none;
+}
+
+.color-picker .type-options label.color {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;         
+  border: 5px solid var(--input-stroke);
+  cursor: pointer;
+  box-sizing: border-box;     
+}
+
+.color-picker .type-options input[type="radio"]:checked + label.color {
+  border-color: var(--shape-button);
+  box-shadow: 0 0 0 2px var(--brand-light);
+}
+
+.color-blue       { background-color: var(--brand-light); }
+.color-dark-blue  { background-color: var(--color-navy); }
+.color-purple     { background-color: var(--color-purple); }
+.color-fuschia    { background-color: var(--color-fuschia); }
+.color-pink       { background-color: var(--color-pink); }
+.color-danger     { background-color: var(--danger); }
+.color-orange     { background-color: var(--color-orange); }
+.color-yellow     { background-color: var(--color-yellow); }
+.color-lime       { background-color: var(--color-lime); }
+.color-green      { background-color: var(--color-green); }
+.color-cyan       { background-color: var(--color-cyan); }

@@ -1,6 +1,6 @@
 input[type="text"], input[type="email"], input[type="tel"] {
     border-radius: 0.5rem;
-    border: 1px solid #363B40;
+    border: 1px solid var(--input-stroke);
     color: var(--text-heading);
     height: 3rem;
     background-color: var(--input-base);
@@ -13,14 +13,14 @@ textarea {
     color: var(--text-heading);
     background-color: var(--input-base);
     padding: 13px 1rem;
-    margin-top: 12px;;               
+    margin-top: 0.75rem;
 }
 
 input[type="date"] {
     position: relative;
     
-    color: #869198;
-    background-color: #1C1F21;
+    color: var(--input-placeholder);
+    background-color: var(--input-base);
     border-radius: 0.5rem;
     border: 1px solid var(--input-stroke);
 
@@ -46,4 +46,12 @@ input {
 label {
     font: var(--body-sm);
     color: var(--text-body);
+}
+
+.radio-wrapper {
+    padding-bottom: 0.75rem;
+
+    & label {
+        padding-top: 0.75rem;
+    }
 }

@@ -136,9 +136,63 @@
                                 name="description"
                                 cols="30"
                                 rows="6"
-                                placeholder="Escreva sobre os detalhes do evento">
-                                </textarea>
+                                placeholder="Escreva sobre os detalhes do evento"
+                                ></textarea>
                             </div>
+                        </fieldset>
+                    </form>
+                </section>
+
+                <section id="customizing">
+                    <form action="" method="post" enctype="multipart/form-data">
+                        <fieldset class="custom">
+                            <section class="title">
+                                <img src="assets/icons/paintbrush-vertical.svg" alt="ícone de pincel">
+                                <legend>Personalização</legend>
+                            </section>
+
+                            <div class="radio-wrapper">
+                                <div class="radio-inside color-picker">
+                                    <label>Cor principal</label>
+
+                                    <div class="type-options">
+                                        <input type="radio" name="main-color" id="blue" value="blue" checked>
+                                        <label for="blue" class="color color-blue"></label>
+
+                                        <input type="radio" name="main-color" id="dark-blue" value="dark-blue">
+                                        <label for="dark-blue" class="color color-dark-blue"></label>
+
+                                        <input type="radio" name="main-color" id="purple" value="purple">
+                                        <label for="purple" class="color color-purple"></label>
+
+                                        <input type="radio" name="main-color" id="fuschia" value="fuschia">
+                                        <label for="fuschia" class="color color-fuschia"></label>
+
+                                        <input type="radio" name="main-color" id="pink" value="pink">
+                                        <label for="pink" class="color color-pink"></label>
+
+                                        <input type="radio" name="main-color" id="danger" value="danger">
+                                        <label for="danger" class="color color-danger"></label>
+
+                                        <input type="radio" name="main-color" id="orange" value="orange">
+                                        <label for="orange" class="color color-orange"></label>
+
+                                        <input type="radio" name="main-color" id="yellow" value="yellow">
+                                        <label for="yellow" class="color color-yellow"></label>
+
+                                        <input type="radio" name="main-color" id="lime" value="lime">
+                                        <label for="lime" class="color color-lime"></label>
+
+                                        <input type="radio" name="main-color" id="green" value="green">
+                                        <label for="green" class="color color-green"></label>
+
+                                        <input type="radio" name="main-color" id="cyan" value="cyan">
+                                        <label for="cyan" class="color color-cyan"></label>
+                                    </div>
+                                </div>
+                            </div>
+
+
                         </fieldset>
                     </form>
                 </section>
@@ -148,6 +202,6 @@
 
 
 
-
+    <script src="script/script.js"></script>
 </body>
 </html>

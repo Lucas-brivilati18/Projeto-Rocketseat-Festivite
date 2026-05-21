@@ -7,7 +7,7 @@
 }
 
 main {
-    border-radius: 12px;
+    border-radius: 0.75rem;
     overflow: auto;
 
     background-image:url(/assets/Background.png);
@@ -38,7 +38,7 @@ main {
 }
 
 aside {
-    border-radius: 12px;
+    border-radius: 0.75rem;
     background-color: var(--shape-body);
     padding: 5rem 8.125rem;
 
