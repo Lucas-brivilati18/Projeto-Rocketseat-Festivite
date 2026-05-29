@@ -32,10 +32,16 @@
 }
 
 .color-picker .type-options {
-  display: flex;             
-  gap: 2rem;                
+  display: flex;            
+  gap: 0.8rem;                
   height: auto;              
   padding-top: 1rem;
+}
+
+.image-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
 }
 
 .color-picker .type-options input[type="radio"] {
