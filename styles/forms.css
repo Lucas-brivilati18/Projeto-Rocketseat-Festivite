@@ -56,3 +56,15 @@
         padding-top: 1.5rem;
     }
 }
+
+#terms{
+    padding-top: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.54rem;
+    
+    .check-wrapper{
+        display: flex;
+        gap: 1rem;    
+    }
+}
