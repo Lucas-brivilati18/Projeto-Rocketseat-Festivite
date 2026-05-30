@@ -52,3 +52,9 @@ aside {
         color: var(--text-heading);
     }
 }
+
+.divider {
+    margin-top: 3rem;
+    color: var(--input-stroke);
+    border: 1px solid;
+}

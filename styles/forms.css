@@ -46,3 +46,13 @@
         object-fit: contain;
     }
 }
+
+#contact {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    .title{
+        padding-top: 1.5rem;
+    }
+}
